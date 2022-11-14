@@ -6,7 +6,7 @@
 
 * A [pull request](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) SHOULD BE MADE upon completion from juniors or seniors, and point this [PR](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) to `master-branch` for merging later upon approval
 
-* Code review SHOULD BE DONE via a **Senior Java Developer [backend]**
+* Code review SHOULD BE DONE via a **1 Senior Java Developer [backend]**
 
 
 *** 
