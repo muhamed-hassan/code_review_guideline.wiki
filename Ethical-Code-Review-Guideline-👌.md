@@ -12,7 +12,7 @@
 *** 
 
 
-# Guide for day to day work [over production code only, AKA money]:
+# Guide for day to day work [over production code only, AKA money 🤑]:
 
 * Validating the `feature-branch` correctness as a black box, using [Jira](https://en.wikipedia.org/wiki/Jira_(software)) ticket as a reference. [Have a local copy on your machine as a **reviewer** for full control]
 
