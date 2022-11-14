@@ -1,8 +1,8 @@
 # Gummies:
 
-* Manage your work buffer queue using Jira for effective productivity without declaring a nuclear war ☢️
+* Manage your work buffer queue using [Jira](https://en.wikipedia.org/wiki/Jira_(software)) for effective productivity without declaring a nuclear war ☢️
 
-* Learn how to use the versioning difference in Java's IDE
+* Learn how to use the versioning difference with Java compatible IDEs
 
 * Learn the basic commands to start using Git effectively, then go deep by well knowing it's design and architecture mate 🙏
 
@@ -12,8 +12,8 @@
 
 * Clone remote repository: `git clone repo-url`
 
-* Creating new feature branch, then switching to it: `git checkout -b feature-branch_jira-ticket-number`
+* Creating new `feature branch`, then switching to it: `git checkout -b feature-branch_jira-ticket-number`
 
-* Merging current feature branch with master branch to be up to date with latest merges: `git merge master`
+* Merging current `feature branch` with `master branch` to be up to date with latest merges: `git merge master`
 
 * Git Reference: `https://git-scm.com/docs`  
