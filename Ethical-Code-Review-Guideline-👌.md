@@ -1,4 +1,4 @@
-# Plan:
+# Plan 📒:
 
 * Multi-branching strategy is used alongside [Git](https://en.wikipedia.org/wiki/Git) over ([Github](https://en.wikipedia.org/wiki/GitHub), [GitLab](https://en.wikipedia.org/wiki/GitLab), [Bitbucket](https://en.wikipedia.org/wiki/Bitbucket), ...)
 
