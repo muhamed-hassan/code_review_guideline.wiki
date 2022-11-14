@@ -8,9 +8,9 @@
 
 * Code review SHOULD BE DONE via a **Senior Java Developer [backend]**
 
-[Jira](https://en.wikipedia.org/wiki/Jira_(software))
 
 *** 
+
 
 # Guide for day to day work [over production code only, AKA money]:
 
