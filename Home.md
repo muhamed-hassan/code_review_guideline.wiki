@@ -4,7 +4,7 @@
 
 * Learn how to use the versioning difference with Java compatible IDEs
 
-* Learn the basic commands to start using Git effectively, then go deep by well knowing it's design and architecture mate 🙏
+* Learn the basic commands to start using [Git](https://en.wikipedia.org/wiki/Git) effectively, then go deep by well knowing it's design and architecture mate 🙏
 
 ***
 
