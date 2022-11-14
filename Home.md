@@ -16,4 +16,4 @@
 
 * Merging current `feature branch` with `master branch` to be up to date with latest merges: `git merge master`
 
-* Git Reference: [Git](https://git-scm.com/docs)
+* [Git Reference](https://git-scm.com/docs)
