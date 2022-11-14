@@ -8,18 +8,18 @@
 
 * Code review SHOULD BE DONE via a **Senior Java Developer [backend]**
 
-[PR](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests)
+[Jira](https://en.wikipedia.org/wiki/Jira_(software))
 
 *** 
 
 # Guide for day to day work [over production code only, AKA money]:
 
-* Validating the `feature-branch` correctness as a black box, using Jira ticket as a reference. [Have a local copy on your machine as a reviewer for full control]
+* Validating the `feature-branch` correctness as a black box, using [Jira](https://en.wikipedia.org/wiki/Jira_(software)) ticket as a reference. [Have a local copy on your machine as a **reviewer** for full control]
 
-* Check the written code to see, is it well formatted via the IDE's formatter for the future readability purposes.
+* Check the written code to see, is it well formatted via the IDE's formatter for the future readability purposes
 
-* Check the written code to see, is it well structured as the [Java Architect] planned or not, to eliminate the code pattern anamolies.
+* Check the written code to see, is it well structured as the **[Java Architect]** planned or not, to eliminate the code pattern anomalies
 
-* Check the written code to see, if a better way of something can be used or not.
+* Check the written code to see, if a better way of something can be used or not
 
-* Use a polite way to give a reasonable amount of time to your teammates to think/reasoning about what you have found so far, and your way from the original references [docs] to prove it before declaring it to them. 
+* Use a polite way to give a reasonable amount of time to your teammates to think/reasoning about what you have found so far, and your way from the original references [docs] to prove it before declaring it to them
