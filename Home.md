@@ -4,13 +4,13 @@
 
 * Learn how to use the versioning difference with Java compatible IDEs
 
-* Learn the basic commands to start using [Git](https://en.wikipedia.org/wiki/Git) effectively, then go deep by well knowing it's design and architecture mate 🙏
+* Learn the basic commands of [Git](https://en.wikipedia.org/wiki/Git) effectively, then go deep by well knowing it's design and architecture mate 🙏
 
 ***
 
 # Sample Git commands: 
 
-* Clone remote repository: `git clone repo-url`
+* Clone remote repository: `git clone <repo-url>`
 
 * Creating new `feature branch`, then switching to it: `git checkout -b feature-branch_jira-ticket-number`
 
