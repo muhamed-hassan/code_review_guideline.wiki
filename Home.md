@@ -1,5 +1,7 @@
 # Gummies:
 
+* Learn to use [distributed version control](https://en.wikipedia.org/wiki/Distributed_version_control) effectively because it has inherited backup features for disaster recovery plans purposes
+
 * Manage your work buffer queue using [Jira](https://en.wikipedia.org/wiki/Jira_(software)) for effective productivity without declaring a nuclear war ☢️
 
 * Learn how to use the versioning difference with Java compatible IDEs
