@@ -1,4 +1,4 @@
-# Gummies:
+# Gummies: 😍
 
 * Learn to use [distributed version control](https://en.wikipedia.org/wiki/Distributed_version_control) effectively because it has inherited backup features for disaster recovery plans purposes
 
