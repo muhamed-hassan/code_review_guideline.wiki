@@ -20,7 +20,7 @@
 
 * Check the written code to see, Is it well formatted via the IDE's formatter for the future readability purposes
 
-* Check the written code to see, Is it well structured as the **[Java Architect]** planned or not, to eliminate the code pattern anomalies to deliver a  live documentation at the end without the need to waste time on handover sessions
+* Check the written code to see, Is it well structured as the **[Java Architect]** planned or not, to eliminate the code pattern anomalies to deliver a  live documentation at the end without the need to waste time on handover sessions 🤮 because it's a bull shit
 
 * Check the written code to see, Is it a better way of something can be used or not
 
