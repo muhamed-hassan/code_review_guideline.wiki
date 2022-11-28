@@ -10,7 +10,7 @@
 
 ***
 
-# Sample Git commands: 
+# Sample Git commands: 👍
 
 * Clone remote repository: `git clone <repo-url>`
 
