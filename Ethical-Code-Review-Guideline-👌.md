@@ -2,6 +2,8 @@
 
 * Multi-branching strategy is used alongside [Git](https://en.wikipedia.org/wiki/Git) over ([Github](https://en.wikipedia.org/wiki/GitHub), [GitLab](https://en.wikipedia.org/wiki/GitLab), [Bitbucket](https://en.wikipedia.org/wiki/Bitbucket), ...)
 
+* Configure the SCM server ([Github](https://en.wikipedia.org/wiki/GitHub), [GitLab](https://en.wikipedia.org/wiki/GitLab), [Bitbucket](https://en.wikipedia.org/wiki/Bitbucket), ...) to make a mandatory pre-check to stop the merge to the `master-branch` until the approval of the [pull request](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests)
+
 * New copy is made of source code using a new branch forked from `master-branch` named `feature-branch_jira-ticket-number`
 
 * A [pull request](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) SHOULD BE MADE upon completion from juniors or seniors, and point this [PR](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) to `master-branch` for merging later upon approval
