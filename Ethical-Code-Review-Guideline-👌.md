@@ -20,7 +20,7 @@
 
 * Validating the `feature-branch` correctness as a black box, using [Jira](https://en.wikipedia.org/wiki/Jira_(software)) ticket as a reference. [Have a local copy on your machine as a **reviewer** for full control]
 
-* Check the written code to see, Is it well formatted via the IDE's formatter for the future readability purposes
+* Check the written code to see, Is it well formatted via the [IDE's](https://en.wikipedia.org/wiki/Integrated_development_environment) formatter for the future readability purposes
 
 * Check the written code to see, Is it well structured as the **[Java Architect]** planned or not, to eliminate the code pattern anomalies to deliver a  live documentation at the end without the need to waste time on handover sessions 🤮 because it's a bull shit
 
