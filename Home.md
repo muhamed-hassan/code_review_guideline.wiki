@@ -4,7 +4,7 @@
 
 * Manage your work buffer queue using [Jira](https://en.wikipedia.org/wiki/Jira_(software)) for effective productivity without declaring a nuclear war ☢️
 
-* Learn how to use the versioning difference with Java compatible IDEs
+* Learn how to use the versioning difference with Java compatible [IDEs](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
 * Learn the basic commands of [Git](https://en.wikipedia.org/wiki/Git) effectively, then go deep by well knowing it's design and architecture mate 🙏
 
