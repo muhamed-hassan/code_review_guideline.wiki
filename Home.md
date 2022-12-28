@@ -2,7 +2,7 @@
 
 * Learn to use [distributed version control](https://en.wikipedia.org/wiki/Distributed_version_control) effectively because it has inherited backup features for disaster recovery plans purposes
 
-* Manage your work buffer queue using an internal-system (project management tool) for effective productivity without declaring a nuclear war ☢️
+* Manage your work buffer queue using an internal-system ([project management](https://en.wikipedia.org/wiki/Project_management) tool) for effective productivity without declaring a nuclear war ☢️
 
 * Learn how to use the versioning difference with Java compatible [IDEs](https://en.wikipedia.org/wiki/Integrated_development_environment)
 
