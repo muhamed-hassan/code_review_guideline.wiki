@@ -18,7 +18,8 @@
 
 * Under this directory `src/main/**` 🤑, but note that Test-code ([unit](https://en.wikipedia.org/wiki/Unit_testing) and [integration](https://en.wikipedia.org/wiki/Integration_testing) tests) will be in the future 😂 🤣 😉 🤖 💩 ☠ when a stable trusted verified complete software is made, also note that current stuff in our world are running via the mercy of Allah (Our GOD, the ONLY creator of this universe) and will always. Just good intention mate 😇
 
-* Validating the `feature-branch` correctness as a black box, using ticket as a reference. [Have a local copy on your machine as a **reviewer** for full control]
+* Validating the `feature-branch` correctness as a black box, using ticket as a reference. 
+  - Have a local copy on your machine as a **reviewer** for full control
 
 * Check the written code to see, Is it well formatted via the [IDE's](https://en.wikipedia.org/wiki/Integrated_development_environment) formatter for the future readability purposes
 
