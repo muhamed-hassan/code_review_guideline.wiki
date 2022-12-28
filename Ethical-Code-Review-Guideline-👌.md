@@ -25,5 +25,4 @@
   - Is it well formatted via the [IDE's](https://en.wikipedia.org/wiki/Integrated_development_environment) formatter for the future readability purposes?
   - Is it well structured as the **[Java Architect]** planned or not, to eliminate the code pattern anomalies to deliver a live documentation at the end without the need to waste time on handover sessions 🤮 because it's a bull shit?
   - Is it a better way of something can be used or not?
-
-* Use a polite way to give a reasonable amount of time to your teammates to think/reasoning about what you have found so far, and your way from the original references [docs] to prove it before declaring it to them
+    - Use a polite way to give a reasonable amount of time to your teammates to think/reasoning about what you have found so far, and your way from the original references [docs] to prove it before declaring it to them
