@@ -14,7 +14,7 @@
 
 # Sample Git commands: 👍
 
-* Clone remote repository: `git clone <repo-url>`
+* [Clone](https://git-scm.com/docs/git-clone) remote repository: `git clone <repo-url>`
 
 * Creating new `feature branch`, then switching to it: `git checkout -b feature-branch_ticket-number`
 
