@@ -1,6 +1,6 @@
 # Plan 📒:
 
-* Multi-branching strategy is used alongside [Git](https://en.wikipedia.org/wiki/Git) over [Github](https://en.wikipedia.org/wiki/GitHub)
+* [Multi-branching strategy](https://en.wikipedia.org/wiki/Branching_(version_control)) is used alongside [Git](https://en.wikipedia.org/wiki/Git) over [Github](https://en.wikipedia.org/wiki/GitHub)
 
 * Configure the [SCM](https://en.wikipedia.org/wiki/Source_Code_Control_System) server as [Github](https://en.wikipedia.org/wiki/GitHub) to make a mandatory pre-check to stop the merge to the `master-branch` until the approval of the [pull request](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests)
 
@@ -8,7 +8,7 @@
 
 * A [pull request](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) SHOULD BE MADE upon completion from juniors or seniors, and point this [PR](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) to `master-branch` for merging later upon approval
 
-* The reviewer (approver) shall merge the [pull request](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) to the `master-branch` upon approval 
+* The **reviewer (approver)** shall merge the [pull request](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) to the `master-branch` upon approval 
 
 * [Code review](https://en.wikipedia.org/wiki/Code_review) SHOULD BE DONE via a **1** `Senior (Java | JavaScript) Developer [backend | web-frontend | mobile-frontend]`
 
