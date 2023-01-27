@@ -6,8 +6,6 @@
 
 * Learn the basic commands of [Git](https://en.wikipedia.org/wiki/Git) effectively, then go deep by well knowing it's design and architecture mate 😇
 
-* What is [Branching](https://en.wikipedia.org/wiki/Branching_(version_control))?
-
 ***
 
 # Sample Git commands: 👍
