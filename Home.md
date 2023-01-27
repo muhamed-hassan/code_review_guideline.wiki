@@ -16,7 +16,7 @@
 
 * [Clone](https://git-scm.com/docs/git-clone) remote repository: `git clone <repo-url>`
 
-* Creating new `feature branch`, then switching to it: `git checkout -b feature-branch_ticket-number`
+* [Creating new `feature branch`, then switching to it](https://git-scm.com/docs/git-checkout): `git checkout -b feature-branch_ticket-number`
 
 * Merging current `feature branch` with `master branch` to be up to date with latest merges: `git merge master`
 
