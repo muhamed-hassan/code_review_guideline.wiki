@@ -1,3 +1,7 @@
+![wp3082324](https://user-images.githubusercontent.com/17825804/219570835-70b01996-8d34-455a-a506-adcad49234d4.png)
+
+***
+
 # Plan 📒:
 
 * [Multi-branching strategy](https://en.wikipedia.org/wiki/Branching_(version_control)) is used alongside [Git](https://en.wikipedia.org/wiki/Git) over [Github](https://en.wikipedia.org/wiki/GitHub)
