@@ -1,3 +1,5 @@
+![1_OY34A4uBsawmGoqpBV3UaA](https://user-images.githubusercontent.com/17825804/219570503-5aba919c-02ee-4b5e-b2ab-27cb42d7b9a7.png)
+
 # Gummies: 😍
 
 * Learn to use [distributed version control](https://en.wikipedia.org/wiki/Distributed_version_control) effectively because it has inherited backup features
