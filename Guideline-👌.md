@@ -18,7 +18,7 @@
 
 *** 
 
-# Guide for day to day work [over production code only, AKA money 🤑]:
+# Guide for day to day work as a REVIEWER [over production code only, AKA money 🤑]:
 
 * Under this directory `src/main/**` 🤑, but note that Test-code ([unit](https://en.wikipedia.org/wiki/Unit_testing) and [integration](https://en.wikipedia.org/wiki/Integration_testing) tests) will be in the future 😂 🤣 😉 🤖 💩 ☠ when a stable trusted verified complete software is made, also note that current stuff in our world are running via the mercy of Allah (Our GOD, the ONLY creator of this universe) and will always. Just good intention mate 😇
 
@@ -30,3 +30,7 @@
   - Is it well structured as the **[Java Architect]** planned or not, to eliminate the code pattern anomalies to deliver a live [documentation](https://en.wikipedia.org/wiki/Software_documentation) at the end without the need to waste time on handover sessions 🤮 because it's non-sense bull shit?
   - Is it a better way of something can be used or not?
     - Use a **polite** way to give a reasonable amount of time to your teammates to think/reasoning about what you have found so far, and your findings from the original references [docs] to prove it before declaring it to them
+
+***
+
+When the **reviewer** identifies an issue, then you have to do it and take your time to understand its POV. Beside that it's better to have a look at [CODE-REFACTORING](https://en.wikipedia.org/wiki/Code_refactoring).
