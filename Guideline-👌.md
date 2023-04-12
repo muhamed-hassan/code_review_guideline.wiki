@@ -33,4 +33,4 @@
 
 ***
 
-When the **reviewer** identifies an issue, then you have to do it and take your time to understand its [POV](https://en.wikipedia.org/wiki/Point_of_view_(philosophy)). Beside that it's better to have a look at [CODE-REFACTORING](https://en.wikipedia.org/wiki/Code_refactoring).
+When the **reviewer** identifies an issue, then you have to do it and take your time ⌛ to understand its [POV](https://en.wikipedia.org/wiki/Point_of_view_(philosophy)). Beside that it's better to have a look at [CODE-REFACTORING](https://en.wikipedia.org/wiki/Code_refactoring).
