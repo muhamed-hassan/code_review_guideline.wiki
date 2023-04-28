@@ -12,6 +12,8 @@
 
 * A [pull request](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) SHOULD BE MADE upon completion from juniors or seniors, and point this [PR](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) to `master-branch` for merging later upon approval ✅
 
+* The ticket state shall be changed according to this [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Tickets-(Working-Item-%5BSmall-unit-of-work-known-as-task-to-be-done-via-a-human-resource%5D)-flow-since-planning-and-writing-till-starting-point) upon being ready for review
+
 * The **reviewer (approver)** shall merge the [pull request](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) to the `master-branch` upon approval ✅
 
 * [Code review](https://en.wikipedia.org/wiki/Code_review) SHOULD BE DONE via a **1** [`Senior (Java | JavaScript) Developer [backend | web-frontend | mobile-frontend]`](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
