@@ -13,7 +13,8 @@
 * A [pull request](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) SHOULD BE MADE upon completion from juniors or seniors, and point this [PR](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) to `master-branch` for merging later upon full approval ✅
   - The ticket state shall be changed according to this [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Tickets-(Working-Item-%5BSmall-unit-of-work-known-as-task-to-be-done-via-a-human-resource%5D)-flow-since-planning-and-writing-till-starting-point) upon being ready for review
   - The **1st reviewer (approver)** shall [review 👀](https://github.com/muhamed-hassan/code_review_guideline/wiki/Guideline-%F0%9F%91%8C#guide-for-day-to-day-work-as-a-reviewer-over-production-code-only-aka-money-) and approve ✅ the [pull request](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) which is done via a [`Senior (Java | JavaScript) Developer [backend | web-frontend | mobile-frontend]`](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-and-Ethical-Development-Specialization)
-  - The **2nd approver** shall approve ✅ the [pull request](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) which is done via a **`Java Architect`** and merge it to the `master-branch` 
+  - The **2nd approver** shall approve ✅ the [pull request](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) which is done via a **`Java Architect`** and merge it to the `master-branch`
+    - Code-base auditing. 
 
 *** 
 
