@@ -12,12 +12,10 @@
 
 ***
 
-# Sample Git commands: 👍
+# Sample [Git commands](https://git-scm.com/docs): 👍
 
 * [Clone](https://git-scm.com/docs/git-clone) remote repository: `git clone <repo-url>`
 
 * [Creating new `feature branch`, then switching to it](https://git-scm.com/docs/git-checkout): `git checkout -b feature-branch_ticket-number`
 
 * [Merging current `feature branch` with `master branch` to be up to date with latest merges](https://git-scm.com/docs/git-merge): `git merge master`
-
-* [Git Reference](https://git-scm.com/docs)
