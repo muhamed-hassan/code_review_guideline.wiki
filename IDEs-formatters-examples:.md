@@ -6,4 +6,8 @@
 
 ***
 
+# VS Code IDE:
+
+Just follow those [instructions](https://code.visualstudio.com/docs/editor/codebasics#_formatting).
+
 
