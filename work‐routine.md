@@ -19,3 +19,7 @@
   - [Move the latest changes you have made locally so far to the remote-git-server](https://git-scm.com/docs/git-push) using `git push -u origin feature-branch_ticket-number`
   
 * Then you have to open a [PR](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) following this [guideline](https://github.com/muhamed-hassan/code_review_guideline/wiki/Guideline-%F0%9F%91%8C) and wait till it be approved ✅, then you can start working on a new ticket.
+
+***
+
+If a malfunctioning is detected during testing the ticket from QA staff, then you have to follow this [guideline](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
