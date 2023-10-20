@@ -16,6 +16,6 @@
 * On completing the work on this ticket, you have to do the below procedures:
   - [Add](https://git-scm.com/docs/git-add) the completed work to the staging area using `git add .`
   - [Prepare the completed work to be moved to the remote-git-server](https://git-scm.com/docs/git-commit) by adding a descriptive message using `git commit -m "message goes here"`.
-  - [Move the latest changes you have made locally so far to the remote-git-server](https://git-scm.com/docs/git-push) using `git push -u origin master`
+  - [Move the latest changes you have made locally so far to the remote-git-server](https://git-scm.com/docs/git-push) using `git push -u origin feature-branch_ticket-number`
   
 * Then you have to open a [PR](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) and wait till it be approved ✅, then you can start working on a new ticket.
