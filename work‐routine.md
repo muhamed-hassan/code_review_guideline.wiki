@@ -9,7 +9,7 @@
 
 * [Cloning an existing git repository](https://git-scm.com/docs/git-clone) happens once using `git clone <repository-url>` inside your local `Workspace` folder.
 
-* Before start working on a git repository locally after cloning it, you have to [bring the latest updates](https://git-scm.com/docs/git-pull) to this repository that have been made so far via other co-workers using `git pull` that is executed inside the folder of this repository.
+* Before start working on a git repository locally after cloning it on the first time, you have to [bring the latest updates](https://git-scm.com/docs/git-pull) to this repository that have been made so far via other co-workers using `git pull` that is executed inside the folder of this repository.
 
 * Then you have to [create a new feature-branch, and switching to it](https://git-scm.com/docs/git-checkout) using `git checkout -b feature-branch_ticket-number`
 
