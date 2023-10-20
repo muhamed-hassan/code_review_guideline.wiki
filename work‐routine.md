@@ -1,0 +1,20 @@
+[Setup ssh keys in both local-development-machine and git-server as Github.](https://docs.github.com/en/github-ae@latest/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+
+***
+***
+
+### Flow of thinking during work:
+
+* Create new folder (directory) inside any partition other than `C`, and call it `Workspace`.
+
+* [Cloning an existing git repository](https://git-scm.com/docs/git-clone) happens once using `git clone <repository-url>` inside your local `Workspace` folder.
+
+* Before start working on a git repository locally after cloning it, you have to [bring the latest updates](https://git-scm.com/docs/git-pull) to this repository that have been made so far via other co-workers using `git pull` that is executed inside the folder of this repository.
+
+* Then you have to [create a new feature-branch, and switching to it](https://git-scm.com/docs/git-checkout) using `git checkout -b feature-branch_ticket-number`
+
+* On completing the work on this ticket, you have to do the below procedures:
+  - [Add](https://git-scm.com/docs/git-add) the completed work to the staging area using `git add .`
+  - [Prepare the completed work to be moved to the remote-git-server](https://git-scm.com/docs/git-commit) by adding a descriptive message using `git commit -m "message goes here"`.
+  - [Merging current feature-branch with master-branch to be up to date with latest merges](https://git-scm.com/docs/git-merge) using `git merge master`.
+  - [Move the latest changes you have made locally so far to the remote-git-server](https://git-scm.com/docs/git-push) using `git push -u origin master`
