@@ -16,7 +16,8 @@
 * On completing the work on this ticket, you have to do the below procedures:
   - [Add](https://git-scm.com/docs/git-add) the completed work to the staging area using `git add .`
   - [Prepare the completed work to be moved to the remote-git-server](https://git-scm.com/docs/git-commit) by adding a descriptive message using `git commit -m "message goes here"`.
-  - [Move the latest changes you have made locally so far to the remote-git-server](https://git-scm.com/docs/git-push) using `git push -u origin feature-branch_ticket-number`
+  - [Move the latest changes you have made locally so far to the remote-git-server](https://git-scm.com/docs/git-push) using `git push -u origin feature-branch_ticket-number`.
+  - ![5](https://github.com/muhamed-hassan/code_review_guideline/assets/17825804/f1bdff5e-740f-4730-818e-4be458e8c2e3) 
   
 * Then you have to open a [PR](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) following this [guideline](https://github.com/muhamed-hassan/code_review_guideline/wiki/Guideline-%F0%9F%91%8C) and wait till it be approved ✅, then you can start working on a new ticket.
 
