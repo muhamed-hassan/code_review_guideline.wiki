@@ -19,7 +19,7 @@
   - [Move the latest changes you have made locally so far to the remote-git-server](https://git-scm.com/docs/git-push) using `git push -u origin feature-branch_ticket-number`.
   - ![5](https://github.com/muhamed-hassan/code_review_guideline/assets/17825804/f1bdff5e-740f-4730-818e-4be458e8c2e3) 
   
-* Then you have to open a [PR](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) following this [guideline](https://github.com/muhamed-hassan/code_review_guideline/wiki/Guideline-%F0%9F%91%8C) and wait till it be approved ✅, then you can start working on a new ticket.
+* Then you have to open a [PR](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) following this [guideline](https://github.com/muhamed-hassan/code_review_guideline/wiki/Guideline-%F0%9F%91%8C) and wait till it be approved ✅, then you can start working on a new ticket. ![6](https://github.com/muhamed-hassan/code_review_guideline/assets/17825804/f53e9f05-51de-4efc-9d0b-891f7357f5bc) ![7](https://github.com/muhamed-hassan/code_review_guideline/assets/17825804/e9278192-1220-4364-8848-4b616a24e4cf) ![8](https://github.com/muhamed-hassan/code_review_guideline/assets/17825804/9c96e2b4-4842-419a-a2d6-439f1ba5ce4e)
 
 ***
 
