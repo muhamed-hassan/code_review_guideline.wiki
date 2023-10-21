@@ -11,7 +11,7 @@
 
 * Before start working on a git repository locally after cloning it on the first time, you have to [bring the latest updates](https://git-scm.com/docs/git-pull) to this repository that have been made so far via other co-workers using `git pull` that is executed inside the folder of this repository. ![3](https://github.com/muhamed-hassan/code_review_guideline/assets/17825804/c513bd4f-deba-4ed5-99d1-12817fe40336)
 
-* Then you have to [create a new feature-branch, and switching to it](https://git-scm.com/docs/git-checkout) using `git checkout -b feature-branch_ticket-number`
+* Then you have to [create a new feature-branch, and switching to it](https://git-scm.com/docs/git-checkout) using `git checkout -b feature-branch_ticket-number`. ![4](https://github.com/muhamed-hassan/code_review_guideline/assets/17825804/27a868d5-3a3e-4f46-90c3-e34761b4e46e)
 
 * On completing the work on this ticket, you have to do the below procedures:
   - [Add](https://git-scm.com/docs/git-add) the completed work to the staging area using `git add .`
