@@ -7,9 +7,9 @@
 
 * Create new folder (directory) inside any partition other than `C`, and call it `Workspace`.
 
-* [Cloning an existing git repository](https://git-scm.com/docs/git-clone) happens once using `git clone <repository-url>` inside your local `Workspace` folder.
+* [Cloning an existing git repository](https://git-scm.com/docs/git-clone) happens once using `git clone <repository-url>` inside your local `Workspace` folder. ![1](https://github.com/muhamed-hassan/code_review_guideline/assets/17825804/4feafd98-fa88-4b3a-9090-931fba2ba19e) ![2](https://github.com/muhamed-hassan/code_review_guideline/assets/17825804/339b6df3-9235-4c7a-8989-f00b9fe35719)
 
-* Before start working on a git repository locally after cloning it on the first time, you have to [bring the latest updates](https://git-scm.com/docs/git-pull) to this repository that have been made so far via other co-workers using `git pull` that is executed inside the folder of this repository.
+* Before start working on a git repository locally after cloning it on the first time, you have to [bring the latest updates](https://git-scm.com/docs/git-pull) to this repository that have been made so far via other co-workers using `git pull` that is executed inside the folder of this repository. ![3](https://github.com/muhamed-hassan/code_review_guideline/assets/17825804/c513bd4f-deba-4ed5-99d1-12817fe40336)
 
 * Then you have to [create a new feature-branch, and switching to it](https://git-scm.com/docs/git-checkout) using `git checkout -b feature-branch_ticket-number`
 
