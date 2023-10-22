@@ -1,4 +1,10 @@
-[Setup ssh keys in both local-development-machine and git-server as Github.](https://docs.github.com/en/github-ae@latest/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+* Set [global username/email configuration](https://git-scm.com/docs/git-config) to identify yourself (dev.machine) from git-server POV:
+  - Set your **username** using `git config --global user.name "FIRST_NAME LAST_NAME"`
+    - Verify **username** using `git config --global user.name`
+  - Set your **email address** using `git config --global user.email "MY_NAME@example.com"`
+    - Verify **email address** using `git config --global user.email`
+
+* [Setup ssh keys in both local-development-machine and git-server as Github.](https://docs.github.com/en/github-ae@latest/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
 
 ***
 ***
