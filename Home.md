@@ -2,6 +2,8 @@
 
 # Gummies: 😍
 
+* What is [coding-conventions](https://en.wikipedia.org/wiki/Coding_conventions)?
+
 * What is [code-review](https://en.wikipedia.org/wiki/Code_review)?
 
 * Learn to use [distributed version control](https://en.wikipedia.org/wiki/Distributed_version_control) effectively because it has inherited backup features
