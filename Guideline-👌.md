@@ -10,7 +10,7 @@
 
 * New copy is made of source code using a new branch forked from `master-branch` named `feature-branch_ticket-number`
 
-* You have to [validate](https://en.wikipedia.org/wiki/Software_testing) the `feature-branch` correctness as a black box, using the ticket as a reference before submitting the pull request
+* You have to [validate](https://en.wikipedia.org/wiki/Software_testing) the `feature-branch` correctness ✅ as a black box, using the ticket as a reference before submitting the pull request
 
 * A [pull request](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) SHOULD BE MADE upon completion from juniors or seniors, and point this [PR](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) to `master-branch` for merging later upon full approval ✅
   - The ticket state shall be changed according to this [flow](https://github.com/muhamed-hassan/safe_planet/wiki/Tickets-(Working-Item-%5BSmall-unit-of-work-known-as-task-to-be-done-via-a-human-resource%5D)-flow-since-planning-and-writing-till-starting-point) upon being ready for review
@@ -24,7 +24,7 @@
 
 * Under this directory `src/main/**` 🤑, but note that Test-code ([unit](https://en.wikipedia.org/wiki/Unit_testing) and [integration](https://en.wikipedia.org/wiki/Integration_testing) tests) will be in the future 😂 🤣 😉 🤖 💩 ☠ when a stable trusted verified complete software is made, also note that current stuff in our world are running via the mercy of Allah (Our GOD, the ONLY creator of this universe) and will always. Just good intention mate 😇
 
-* [Validating](https://en.wikipedia.org/wiki/Software_testing) the `feature-branch` correctness as a black box, using the ticket as a reference. 
+* [Validating](https://en.wikipedia.org/wiki/Software_testing) the `feature-branch` correctness ✅ as a black box, using the ticket as a reference. 
   - Have a local copy on your machine as a **reviewer** for full control
 
 * Check the written code to see: 
