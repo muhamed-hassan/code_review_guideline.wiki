@@ -6,6 +6,6 @@ You have to [validate](https://en.wikipedia.org/wiki/Software_testing) the `feat
 
 * You SHOULD test this finished piece of code as a black of box using 2 paths of scenarios:
   - Happy scenario:
-    - Which means testing the finished piece of code as a black of box using **valid inputs ✅**, then you have the check if the finished piece of code can **process them properly or not** by checking **the real outputs and comparing them the expectations**.
+    - Which means testing the finished piece of code as a black of box using **valid inputs ✅**, then you have the check if the finished piece of code can **process them properly or not** by checking **the real outputs and comparing them with the expectations**.
   - Unhappy scenario:
-    - Which means testing the finished piece of code as a black of box using **invalid inputs ❌**, then you have the check if the finished piece of code can **process them properly or not** by checking **the real outputs and comparing them the expectations**.
+    - Which means testing the finished piece of code as a black of box using **invalid inputs ❌**, then you have the check if the finished piece of code can **process them properly or not** by checking **the real outputs and comparing them with the expectations**.
