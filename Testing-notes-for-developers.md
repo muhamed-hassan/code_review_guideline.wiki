@@ -1,6 +1,6 @@
 ![batman___protector_of_gotham_on_a_stormy_night_by_skyedigitaltales_di7q9ay-fullview](https://github.com/user-attachments/assets/c57f0f89-0e5a-4a50-97cf-defd830cbb6e)
 
-You have to [validate](https://en.wikipedia.org/wiki/Software_testing) the feature-branch correctness ✅ as a black box, using the ticket as a reference before submitting the pull request:
+You have to [validate](https://en.wikipedia.org/wiki/Software_testing) the `feature-branch` correctness ✅ as a black box, using the ticket as a reference before submitting the pull request:
 
 * You shall have the expectation of what this piece of shall process which can be found in the ticket
 
