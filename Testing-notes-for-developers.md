@@ -50,12 +50,12 @@ void executeHappyScenario() {
     
     // Inputs => assume it has been entered via the user
     // Note that its expected that radius should a positive value
-    float radius = 10.45;
+    float radius = 10.45; ✅
 
     // Processing
-    float bi = 3.14159;
-    float area = bi * radius * radius; // the correct mathematical formula of calculating the area of a circle
-    float circumference = 2 * bi * radius; // the correct mathematical formula of calculating the circumference of a circle 
+    float bi = 3.14159; ✅
+    float area = bi * radius * radius; ✅ // the correct mathematical formula of calculating the area of a circle
+    float circumference = 2 * bi * radius; ✅ // the correct mathematical formula of calculating the circumference of a circle 
 
     // Outputs
     cout << "area = " << area << endl;
@@ -90,6 +90,26 @@ void executeUnhappyScenario2() {
     
     // Inputs => assume it has been entered via the user
     // Note that its expected that radius should a positive value
+    float radius = 8.64;
+
+    // Processing
+    float bi = 5.77; // entering a wrong value of the BI constant ❌ that will result in a wrong output ❌
+    float area = bi * radius * radius; // the correct mathematical formula of calculating the area of a circle
+    float circumference = 2 * bi * radius; // the correct mathematical formula of calculating the circumference of a circle 
+
+    // Outputs
+    cout << "area = " << area << endl;
+    cout << "circumference = " << circumference << endl;
+}
+```
+
+## Unhappy scenario 3 ❌:
+
+```
+void executeUnhappyScenario3() {
+    
+    // Inputs => assume it has been entered via the user
+    // Note that its expected that radius should a positive value
     float radius = 8.64; 
 
     // Processing
@@ -103,10 +123,10 @@ void executeUnhappyScenario2() {
 }
 ```
 
-## Unhappy scenario 3 ❌:
+## Unhappy scenario 4 ❌:
 
 ```
-void executeUnhappyScenario3() {
+void executeUnhappyScenario4() {
     
     // Inputs => assume it has been entered via the user
     // Note that its expected that radius should a positive value
