@@ -9,3 +9,116 @@ You have to [validate](https://en.wikipedia.org/wiki/Software_testing) the `feat
     - Which means testing the finished piece of code as a black of box using **valid inputs ✅**, then you have the check if the finished piece of code can **process them properly or not** by checking **the real outputs and comparing them with the expectations**.
   - Unhappy scenario:
     - Which means testing the finished piece of code as a black of box using **invalid inputs ❌**, then you have the check if the finished piece of code can **process them properly or not** by checking **the real outputs and comparing them with the expectations**.
+
+***
+***
+
+# Example on a written program using C++:
+
+```
+    /*
+    Problem definition:
+    *******************
+    Write a program that asks the user to enter the radius of a circle and then, computes and displays the circle's area and circumference
+    */
+```
+
+## Normal scenario:
+
+```
+void executeNormalScenario() {
+    
+    // Inputs => assume it has been entered via the user
+    // Note that its expected that radius should a positive value
+    float radius = 5.5;
+
+    // Processing
+    float bi = 3.14159;
+    float area = bi * radius * radius; // the correct mathematical formula of calculating the area of a circle
+    float circumference = 2 * bi * radius; // the correct mathematical formula of calculating the circumference of a circle 
+
+    // Outputs
+    cout << "area = " << area << endl;
+    cout << "circumference = " << circumference << endl;
+}
+```
+
+## Happy scenario ✅:
+
+```
+void executeHappyScenario() {
+    
+    // Inputs => assume it has been entered via the user
+    // Note that its expected that radius should a positive value
+    float radius = 10.45;
+
+    // Processing
+    float bi = 3.14159;
+    float area = bi * radius * radius; // the correct mathematical formula of calculating the area of a circle
+    float circumference = 2 * bi * radius; // the correct mathematical formula of calculating the circumference of a circle 
+
+    // Outputs
+    cout << "area = " << area << endl;
+    cout << "circumference = " << circumference << endl;
+}
+```
+
+## Unhappy scenario 1 ❌:
+
+```
+void executeUnhappyScenario1() {
+    
+    // Inputs => assume it has been entered via the user
+    // Note that its expected that radius should a positive value
+    float radius = -8.64; // entering invalid input that represents a negative value ❌ which shall results a wrong output ❌
+
+    // Processing
+    float bi = 3.14159;
+    float area = bi * radius * radius; // the correct mathematical formula of calculating the area of a circle
+    float circumference = 2 * bi * radius; // the correct mathematical formula of calculating the circumference of a circle 
+
+    // Outputs
+    cout << "area = " << area << endl;
+    cout << "circumference = " << circumference << endl;
+}
+```
+
+## Unhappy scenario 2 ❌:
+
+```
+void executeUnhappyScenario2() {
+    
+    // Inputs => assume it has been entered via the user
+    // Note that its expected that radius should a positive value
+    float radius = 8.64; 
+
+    // Processing
+    float bi = 3.14159;
+    float area = bi * radius - radius; // writing incorrect mathematical formula ❌ of calculating the area of a circle will result in a wrong output
+    float circumference = 2 * bi * radius; // the correct mathematical formula of calculating the circumference of a circle 
+
+    // Outputs
+    cout << "area = " << area << endl;
+    cout << "circumference = " << circumference << endl;
+}
+```
+
+## Unhappy scenario 3 ❌:
+
+```
+void executeUnhappyScenario3() {
+    
+    // Inputs => assume it has been entered via the user
+    // Note that its expected that radius should a positive value
+    float radius = 8.64; 
+
+    // Processing
+    float bi = 3.14159;
+    float area = bi * radius * radius; // the correct mathematical formula of calculating the area of a circle
+    float circumference = 2 * bi + radius; // writing incorrect mathematical formula ❌ of calculating the circumference of a circle 
+
+    // Outputs
+    cout << "area = " << area << endl;
+    cout << "circumference = " << circumference << endl;
+}
+```
