@@ -1,3 +1,5 @@
+![adoptable_dark_horseman___open__by_lunaflows7_dj0iq6u-fullview](https://github.com/user-attachments/assets/f5832eb6-dfbc-4f1b-8d50-e7df53e40e77)
+
 * Set [global username/email configuration](https://git-scm.com/docs/git-config) to identify yourself (dev.machine) from git-server POV:
   - Set your **username** using `git config --global user.name "FIRST_NAME LAST_NAME"`
     - Verify **username** using `git config --global user.name`
