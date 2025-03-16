@@ -34,3 +34,9 @@
     - Use a **polite** way to give a reasonable amount of time to your teammates to think/reasoning about what you have found so far, and your findings from the original references [docs] to prove it before declaring it to them
 
 * When you identifies an issue, then you have to do it and take your time ⌛ to understand its [POV](https://en.wikipedia.org/wiki/Point_of_view_(philosophy)). Beside that it's better to have a look at [CODE-REFACTORING](https://en.wikipedia.org/wiki/Code_refactoring).
+
+***
+
+![characteristics-of-good-quality-code](https://github.com/user-attachments/assets/b979a869-6d4d-4bd3-8141-cab605151cfe)
+
+
