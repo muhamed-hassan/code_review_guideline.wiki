@@ -78,5 +78,8 @@ notepad id_rsa.pub
 * Then you have to open a [PR](https://en.wikipedia.org/wiki/Distributed_version_control#Pull_requests) following this [guideline](https://github.com/muhamed-hassan/code_review_guideline/wiki/Guideline-%F0%9F%91%8C) and wait till it be approved ✅, then you can start working on a new ticket. ![6](https://github.com/muhamed-hassan/code_review_guideline/assets/17825804/f53e9f05-51de-4efc-9d0b-891f7357f5bc) ![7](https://github.com/muhamed-hassan/code_review_guideline/assets/17825804/e9278192-1220-4364-8848-4b616a24e4cf) ![8](https://github.com/muhamed-hassan/code_review_guideline/assets/17825804/9c96e2b4-4842-419a-a2d6-439f1ba5ce4e)
 
 ***
+***
 
-If a malfunctioning is detected during testing the ticket from QA staff, then you have to follow this [guideline](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
+# If a malfunctioning is detected during testing the ticket from QA staff, then you have to follow this [guideline](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
+
+![allthings how-fix-bcm20702a0-driver-error-on-windows-10-computer-error-fix](https://github.com/user-attachments/assets/48d63c1d-7db4-42c3-a504-d2280677e093)
