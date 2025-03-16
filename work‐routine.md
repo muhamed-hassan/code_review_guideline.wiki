@@ -82,4 +82,4 @@ notepad id_rsa.pub
 
 # If a malfunctioning is detected during testing the ticket from QA staff, then you have to follow this [guideline](https://github.com/muhamed-hassan/safe_planet/wiki/Testing-notes-(QA-Tester)).
 
-![allthings how-fix-bcm20702a0-driver-error-on-windows-10-computer-error-fix](https://github.com/user-attachments/assets/48d63c1d-7db4-42c3-a504-d2280677e093)
+![Finding And Fixing Bugs (1)-1](https://github.com/user-attachments/assets/361f0110-a9a8-43ac-88cd-f9c27d4b1ca3)
