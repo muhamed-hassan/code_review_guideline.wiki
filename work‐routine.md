@@ -59,7 +59,7 @@ notepad id_rsa.pub
 ***
 ***
 
-### Flow of thinking during work:
+# Flow of thinking during work:
 
 * Create new folder (directory) inside any partition other than `C`, and call it `Workspace`.
 
