@@ -1,12 +1,60 @@
 ![adoptable_dark_horseman___open__by_lunaflows7_dj0iq6u-fullview](https://github.com/user-attachments/assets/f5832eb6-dfbc-4f1b-8d50-e7df53e40e77)
 
-* Set [global username/email configuration](https://git-scm.com/docs/git-config) to identify yourself (dev.machine) from git-server POV:
-  - Set your **username** using `git config --global user.name "FIRST_NAME LAST_NAME"`
-    - Verify **username** using `git config --global user.name`
-  - Set your **email address** using `git config --global user.email "MY_NAME@example.com"`
-    - Verify **email address** using `git config --global user.email`
+# Set [global username/email configuration](https://git-scm.com/docs/git-config) to identify yourself (dev.machine) from git-server POV:
+* Set your **username** using `git config --global user.name "FIRST_NAME LAST_NAME"`
+  - Verify **username** using `git config --global user.name`
+* Set your **email address** using `git config --global user.email "MY_NAME@example.com"`
+  - Verify **email address** using `git config --global user.email`
 
-* [Setup ssh keys in both local-development-machine and git-server as Github.](https://docs.github.com/en/github-ae@latest/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+# Setup ssh keys in both local-development-machine and git-server as Github:
+
+### Generating a new SSH key and adding it to the ssh-agent
+
+Open the command prompt pointing to your windows-user-account-name.
+
+```
+ssh-keygen -t ed25519 -C "your_email@example.com"
+
+# a new ssh-key will be generated, for instance it'll be named id_ed25519
+```
+
+### Adding your SSH key to the ssh-agent
+
+```
+ssh-add "C:\Users\YOUR_WINDOWS_USER_ACCOUNT_NAME\.ssh\id_ed25519"
+
+# id_ed25519 => the name of the generated ssh-key
+```
+
+### Copy the SSH's public-key to your clipboard. 
+
+It's be opened in a notepad file after navigating to the `.ssh` folder.
+
+```
+cd "C:\Users\YOUR_WINDOWS_USER_ACCOUNT_NAME\.ssh"
+
+notepad id_rsa.pub
+```
+
+### Add the contents of the SSH's public-key into your Github account:
+
+1. In the upper-right corner of any page on GitHub, click your profile photo, then click **`Settings`**.
+
+2. In the "Access" section of the sidebar, click **`SSH and GPG keys`**.
+
+3. Click **`New SSH key`**.
+
+4. In the "Title" field, add a descriptive label for the new key. For example, if you're using a personal laptop, you might call this key "Personal laptop".
+
+5. Select the type of key: **`Authentication Key`**.
+
+6. In the "Key" field, paste your public key.
+
+7. Click **`Add SSH key`**.
+
+8. If prompted, confirm access to your account on GitHub.
+
+![image](https://github.com/user-attachments/assets/3d862c70-df21-41d7-b7f6-ee6248de5791)
 
 ***
 ***
