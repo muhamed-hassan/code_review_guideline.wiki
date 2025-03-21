@@ -1,5 +1,3 @@
-![5a246390d86ac38d260acf591543d8b0](https://user-images.githubusercontent.com/17825804/219570479-e3b62618-15e3-4ea3-8bb8-3bf969587f8b.jpg)
-
 # Gummies: 😍
 
 * What is [coding-conventions](https://en.wikipedia.org/wiki/Coding_conventions)?
