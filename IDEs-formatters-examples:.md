@@ -12,4 +12,13 @@
 
 ![image](https://github.com/user-attachments/assets/a0390719-041a-4299-ac13-cb38e272adb4)
 
+***
+
+# Codeblocks IDE:
+
+**`Right-click inside source-code-file > Format use AStyle`**
+
+![image](https://github.com/user-attachments/assets/c2d7f2b7-babc-4355-86bb-b816aa06402c)
+
+
 
