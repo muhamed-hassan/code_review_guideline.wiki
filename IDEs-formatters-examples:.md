@@ -2,7 +2,7 @@
 
 **`Right-click inside source-code-file > Source > Format`**
 
-![image](https://github.com/muhamed-hassan/code_review_guideline/assets/17825804/7f65488b-8eb0-4f42-998c-776248583cb1)
+![image](https://github.com/user-attachments/assets/3075f9e5-c642-40c5-a231-eed646d44b61)
 
 ***
 
