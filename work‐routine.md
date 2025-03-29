@@ -1,6 +1,13 @@
 ![adoptable_dark_horseman___open__by_lunaflows7_dj0iq6u-fullview](https://github.com/user-attachments/assets/f5832eb6-dfbc-4f1b-8d50-e7df53e40e77)
 
+# [Download git](https://git-scm.com/downloads) and install it on your machine:
+
+![image](https://github.com/user-attachments/assets/ba65f2eb-5fb3-4378-9da2-cfaedc2c326a)
+
+
+
 # Set [global username/email configuration](https://git-scm.com/docs/git-config) to identify yourself (dev.machine) from git-server POV:
+
 * Set your **username** using `git config --global user.name "FIRST_NAME LAST_NAME"`
   - Verify **username** using `git config --global user.name`
 * Set your **email address** using `git config --global user.email "MY_NAME@example.com"`
