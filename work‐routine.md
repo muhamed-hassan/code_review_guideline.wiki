@@ -4,7 +4,7 @@
 
 ![image](https://github.com/user-attachments/assets/ba65f2eb-5fb3-4378-9da2-cfaedc2c326a)
 
-
+![image X](https://github.com/user-attachments/assets/be4f7d8a-689e-49e5-8017-fd60a3aa714c)
 
 # Set [global username/email configuration](https://git-scm.com/docs/git-config) to identify yourself (dev.machine) from git-server POV:
 
