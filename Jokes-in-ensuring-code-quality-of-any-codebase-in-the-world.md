@@ -11,3 +11,9 @@
 ![https___dev-to-uploads s3 amazonaws com_uploads_articles_qgs49kuky6z7zp744sem](https://github.com/user-attachments/assets/a0545330-2848-47c3-9f25-f395df047077)
 
 ![inline-agile-technical-debt-3-2x](https://github.com/user-attachments/assets/3b398a20-a32a-4f24-991b-84382d8a8f87)
+
+![tortoiseMerge3WayMerge](https://github.com/user-attachments/assets/4a5d739d-0add-45ee-98ff-73661951f0d8)
+
+![win_2_header](https://github.com/user-attachments/assets/a79c3a81-09d6-4053-b724-708c693a1f49)
+
+![compare-changes-in-github-desktop](https://github.com/user-attachments/assets/a0a037f9-83b0-4471-b653-7e7b394450b6)
