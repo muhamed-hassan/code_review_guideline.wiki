@@ -18,6 +18,10 @@
 
 ![testing-pyramid](https://github.com/user-attachments/assets/03c4e400-f19a-4554-ab25-56831e0ddeb2)
 
+![514376307_17917269573101795_2766624716239216141_n](https://github.com/user-attachments/assets/09654484-c506-4c32-8251-6896f8d06855)
+
+![Frame 1000008602](https://github.com/user-attachments/assets/892d8db4-ac91-465b-907a-5307743ebd49)
+
 ![67618f9e36569ad8ee3ddff9_67618f21b29c5755d79343cb_1](https://github.com/user-attachments/assets/21f40df2-d717-4b6d-893f-66e17e673645)
 
 ![Appium](https://github.com/user-attachments/assets/278faf45-d907-4e98-bd9b-12d593a1b382)
