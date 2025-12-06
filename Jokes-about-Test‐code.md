@@ -16,6 +16,10 @@
 
 ***
 
+[TDD](https://en.wikipedia.org/wiki/Test-driven_development) vs. [BDD](https://en.wikipedia.org/wiki/Behavior-driven_development)
+
+***
+
 ![testing-pyramid](https://github.com/user-attachments/assets/03c4e400-f19a-4554-ab25-56831e0ddeb2)
 
 ![514376307_17917269573101795_2766624716239216141_n](https://github.com/user-attachments/assets/09654484-c506-4c32-8251-6896f8d06855)
