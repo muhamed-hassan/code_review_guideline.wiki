@@ -13,3 +13,13 @@
 * [performance testing](https://en.wikipedia.org/wiki/Software_performance_testing)
 
 * [security testing](https://en.wikipedia.org/wiki/Security_testing)
+
+***
+
+![testing-pyramid](https://github.com/user-attachments/assets/03c4e400-f19a-4554-ab25-56831e0ddeb2)
+
+![67618f9e36569ad8ee3ddff9_67618f21b29c5755d79343cb_1](https://github.com/user-attachments/assets/21f40df2-d717-4b6d-893f-66e17e673645)
+
+![Appium](https://github.com/user-attachments/assets/278faf45-d907-4e98-bd9b-12d593a1b382)
+
+![Cucumber- The Secret Ingredient to Efficient, Modern Software Testing 1](https://github.com/user-attachments/assets/f3c046a2-f6b4-42d4-bf55-4d4f208aa2a4)
