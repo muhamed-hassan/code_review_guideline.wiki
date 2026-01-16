@@ -37,10 +37,6 @@
 
 ***
 
-![o7tf2qluvso71](https://github.com/user-attachments/assets/502dd266-0646-4942-a71b-307aa201be30)
-
-***
-
 ![characteristics-of-good-quality-code](https://github.com/user-attachments/assets/b979a869-6d4d-4bd3-8141-cab605151cfe)
 
 
