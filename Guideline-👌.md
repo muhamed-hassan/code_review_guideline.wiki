@@ -1,4 +1,4 @@
-![wp3082324](https://user-images.githubusercontent.com/17825804/219570835-70b01996-8d34-455a-a506-adcad49234d4.png)
+![How git works?](https://github.com/user-attachments/assets/e902eaf3-56a8-4e2c-944c-65d2f91889f8)
 
 ***
 
