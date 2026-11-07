@@ -9,3 +9,8 @@ target/
 .project
 .settings
 ```
+
+***
+***
+
+![desktop-hd-north-america-wallpaper](https://github.com/user-attachments/assets/481c7983-3022-4b07-a5c2-b154f86a8caf)
