@@ -8,7 +8,7 @@
 
 * [Usage of `gitignore`](https://github.com/muhamed-hassan/code_review_guideline/wiki/Usage-of-gitignore)
 
-* Jokes section
+* Jokes section 🤡 🤣
   - [Jokes in ensuring code quality of any codebase in the world](https://github.com/muhamed-hassan/code_review_guideline/wiki/Jokes-in-ensuring-code-quality-of-any-codebase-in-the-world)
   - [Jokes about Test‐code](https://github.com/muhamed-hassan/code_review_guideline/wiki/Jokes-about-Test%E2%80%90code)
   - [Jokes of SCM](https://github.com/muhamed-hassan/code_review_guideline/wiki/Jokes-of-SCM) 
