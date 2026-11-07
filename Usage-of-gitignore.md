@@ -1,0 +1,1 @@
+# What is [`gitignore`](https://git-scm.com/docs/gitignore)?
